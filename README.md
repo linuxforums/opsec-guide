@@ -6,40 +6,43 @@
 - **Identify adversaries**: Corporations, hackers, or specific entities
 - **Determine capabilities**: Technical resources and legal authority
 - **Assess risks**: What you're protecting and potential consequences
+- **Resources**: [EFF's Threat Modeling Guide](https://ssd.eff.org/module/your-security-plan)
 
 ## Digital Hygiene Fundamentals
 
 ### Communication Security
-- **Signal** for encrypted messaging (verify safety numbers)
-- **ProtonMail** or **Tutanota** for encrypted email
-- **Session** for metadata-resistant messaging
-- Avoid SMS/regular email for sensitive communications
+- **[Signal](https://signal.org/)** for encrypted messaging (verify safety numbers)
+- **[ProtonMail](https://proton.me/mail)** or **[Tutanota](https://tutanota.com/)** for encrypted email
+- **[Session](https://getsession.org/)** for metadata-resistant messaging
+- **Avoid SMS/regular email** for sensitive communications
 
 ### Network Anonymity
 
 #### VPN Usage
-- **Choose reputable providers**: Mullvad, ProtonVPN, IVPN
+- **Choose reputable providers**: [Mullvad](https://mullvad.net/), [ProtonVPN](https://protonvpn.com/), [IVPN](https://www.ivpn.net/)
 - **No-logs policy** verification required
 - **Payment**: Cryptocurrency or cash
 - **Kill switch** always enabled
 - **DNS leak protection** essential
+- **Testing**: [DNS Leak Test](https://www.dnsleaktest.com/)
 
 #### Tor Network
-- **Tor Browser** for web browsing
+- **[Tor Browser](https://www.torproject.org/)** for web browsing
 - **Avoid torrents** over Tor
 - **Don't log into personal accounts** while using Tor
-- Use ** bridges** if Tor is blocked
+- Use **bridges** if Tor is blocked
+- **Tor Project Official Site**: https://www.torproject.org/
 
 ## Device Security
 
 ### Computer Hardening
-- **Qubes OS** or **Tails** for high-security needs
+- **[Qubes OS](https://www.qubes-os.org/)** or **[Tails](https://tails.boum.org/)** for high-security needs
 - **Full disk encryption** enabled
 - **Regular security updates**
 - **Minimal software installation**
 
 ### Mobile Security
-- **GrapheneOS** or **CalyxOS** on compatible devices
+- **[GrapheneOS](https://grapheneos.org/)** or **[CalyxOS](https://calyxos.org/)** on compatible devices
 - **Disable unnecessary sensors**
 - **App permissions** minimized
 - **No biometric authentication**
@@ -57,12 +60,13 @@
 - **No location tagging**
 - **Metadata removal** from images
 - **Limited personal details**
+- **Tool**: [ExifTool](https://exiftool.org/) for metadata removal
 
 ## Financial Privacy
 
 ### Payment Methods
 - **Cash** for sensitive purchases
-- **Monero** or **Bitcoin** (with proper mixing)
+- **[Monero](https://www.getmonero.org/)** or **Bitcoin** (with proper mixing)
 - **Prepaid cards** purchased with cash
 - **No loyalty programs**
 
@@ -96,9 +100,10 @@
 ```
 
 ### Email Security
-- **Alias services** (SimpleLogin, AnonAddy)
+- **Alias services** ([SimpleLogin](https://simplelogin.io/), [AnonAddy](https://anonaddy.com/))
 - **PGP encryption** for sensitive emails
 - **Separate email providers** for different identities
+- **PGP Guide**: [EFF PGP Tutorial](https://ssd.eff.org/module/how-use-pgp-linux)
 
 ## Advanced Techniques
 
@@ -108,7 +113,7 @@
 - **Device dedicated** to specific activities
 
 ### Data Protection
-- **Veracrypt** for file encryption
+- **[Veracrypt](https://www.veracrypt.fr/)** for file encryption
 - **Plausible deniability** where appropriate
 - **Regular secure deletion** of unnecessary data
 
@@ -130,7 +135,7 @@
 
 ### Regular Checks
 - **Google yourself** to see public information
-- **Have I Been Pwned** for credential breaches
+- **[Have I Been Pwned](https://haveibeenpwned.com/)** for credential breaches
 - **Data broker removal** services
 - **Credit report monitoring**
 
@@ -156,22 +161,38 @@
 ## Tools & Resources
 
 ### Recommended Software
-- **Password managers**: Bitwarden, KeePassXC
-- **Encrypted storage**: Cryptomator, Veracrypt
-- **Secure notes**: Standard Notes, Joplin
-- **File sharing**: OnionShare, Firefox Send
+- **Password managers**: [Bitwarden](https://bitwarden.com/), [KeePassXC](https://keepassxc.org/)
+- **Encrypted storage**: [Cryptomator](https://cryptomator.org/), [Veracrypt](https://www.veracrypt.fr/)
+- **Secure notes**: [Standard Notes](https://standardnotes.com/), [Joplin](https://joplinapp.org/)
+- **File sharing**: [OnionShare](https://onionshare.org/), [Firefox Send](https://send.firefox.com/)
 
 ### Learning Resources
-- **Privacy Guides** (privacyguides.org)
-- **EFF Surveillance Self-Defense**
-- **The New Oil** privacy resources
-- **Local privacy advocacy groups**
+- **[Privacy Guides](https://www.privacyguides.org/)** - Comprehensive privacy recommendations
+- **[EFF Surveillance Self-Defense](https://ssd.eff.org/)** - Digital security guides
+- **[The New Oil](https://thenewoil.org/)** - Privacy resources and tutorials
+- **[Decius's Security Guide](https://github.com/Decius/holistic-security)** - Advanced security practices
+- **[Privacy Tools](https://www.privacytools.io/)** - Software recommendations
+
+### Verification & Testing Resources
+- **[BrowserLeaks](https://browserleaks.com/)** - Browser fingerprinting tests
+- **[IPLeak](https://ipleak.net/)** - IP and DNS leak testing
+- **[Cover Your Tracks](https://coveryourtracks.eff.org/)** - Browser fingerprinting test by EFF
+
+### Community Resources
+- **[Privacy Reddit](https://www.reddit.com/r/privacy/)** - Privacy discussions
+- **[OPsec Reddit](https://www.reddit.com/r/opsec/)** - Operational security discussions
+- **[Whonix Forums](https://forums.whonix.org/)** - Anonymity-focused discussions
 
 ---
 
 ## Important Reminder
 
 **Complete anonymity is extremely difficult to achieve and maintain.** This guide focuses on reducing your digital footprint and increasing privacy, but determined adversaries with significant resources may still be able to track activities. Always operate within legal boundaries and consider the ethical implications of your actions.
+
+### Additional Reading
+- [EFF: Why Anonymity Matters](https://www.eff.org/issues/anonymity)
+- [Tor Project: Why Use Tor](https://www.torproject.org/about/torusers.html.en)
+- [Privacy Guides: Advanced Privacy Tips](https://www.privacyguides.org/en/advanced/)
 
 <p align="center">
 	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" />
